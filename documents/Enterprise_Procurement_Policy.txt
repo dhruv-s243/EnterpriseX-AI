@@ -1,0 +1,10 @@
+ENTERPRISE PROCUREMENT & INVENTORY REPLENISHMENT POLICY (POL-MM-010)
+Applies to: Plant 1000 Procurement, Maintenance, and Operations
+
+1. REORDER POINT & SAFETY STOCK RULES
+When unrestricted inventory quantity falls at or below the SAP Material Master Reorder Point, a Purchase Requisition (PR) must be drafted immediately.
+Critical spare parts (Material Type ERSA, e.g., MAT-SP-901 and MAT-SP-902) must maintain minimum safety stock levels to prevent prolonged unplanned machine downtime.
+
+2. VENDOR SELECTION & APPROVAL THRESHOLDS
+- Approved vendors with On-Time Delivery (OTD) >= 90% (such as Apex Precision Bearings Inc., VND-1001) are preferred for critical spares.
+- All automated or AI-recommended Purchase Requisitions and SAP PM Work Orders require explicit Manager or Admin human-in-the-loop approval before conversion to Purchase Orders or released SAP transactions.

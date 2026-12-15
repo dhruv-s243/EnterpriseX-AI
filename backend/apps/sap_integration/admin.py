@@ -1,0 +1,46 @@
+from django.contrib import admin
+
+from .models import (
+    BreakdownRecord,
+    Customer,
+    Delivery,
+    Equipment,
+    ExpenseRecord,
+    FinancialTransaction,
+    GoodsReceipt,
+    InventoryStock,
+    InvoiceRecord,
+    MaintenanceHistory,
+    MaintenanceNotification,
+    Material,
+    ProductionOrder,
+    PurchaseOrder,
+    PurchaseRequisition,
+    SalesOrder,
+    SAPConnectionConfig,
+    Vendor,
+    WorkOrder,
+)
+
+for model in (
+    SAPConnectionConfig,
+    Material,
+    InventoryStock,
+    Vendor,
+    PurchaseRequisition,
+    PurchaseOrder,
+    GoodsReceipt,
+    Equipment,
+    MaintenanceHistory,
+    ProductionOrder,
+    BreakdownRecord,
+    MaintenanceNotification,
+    WorkOrder,
+    InvoiceRecord,
+    ExpenseRecord,
+    FinancialTransaction,
+    Customer,
+    SalesOrder,
+    Delivery,
+):
+    admin.site.register(model)

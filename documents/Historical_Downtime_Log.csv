@@ -1,0 +1,5 @@
+record_id,equipment_id,failure_mode,downtime_minutes,root_cause,action_taken
+HIST-01,EQ-CNC-01,Coolant Relay Fault,95,Failed spindle cooling fan relay,Replaced coolant fan relay and flushed coolant lines
+HIST-02,EQ-PRESS-02,Main Manifold Pressure Drop,140,Damaged pressure relief O-ring,Replaced MAT-SP-902 seal and re-tested at 220 bar
+HIST-03,EQ-PRESS-02,Proportional Valve Stall,210,Contaminated spool cartridge,Cleaned valve manifold and replaced proportional valve assembly
+HIST-04,EQ-CONV-03,Conveyor Belt Misalignment,35,Loose tensioner bracket,Realigned belt tracking roller and torqued bracket

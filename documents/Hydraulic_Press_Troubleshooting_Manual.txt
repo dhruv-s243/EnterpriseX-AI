@@ -1,0 +1,18 @@
+TECHNICAL MAINTENANCE MANUAL: 600T HYDRAULIC STAMPING PRESS (MAN-PM-202)
+Equipment Scope: EQ-PRESS-02 (Schuler HP-600T Hydraulic Stamping Press, Work Center WC-PRESS-01)
+Plant: 1000 (Austin Precision Plant)
+
+1. HYDRAULIC PRESSURE LOSS & PROPORTIONAL VALVE STALL
+Symptom: System pressure drops below 140 bar during stamping stroke, triggering emergency ram stall and production stoppage.
+Primary Root Cause: Internal fluid bypass caused by a worn or extruded proportional valve seal, or sticking main spool cartridge.
+
+2. TROUBLESHOOTING PROCEDURE
+Step 1: Isolate main hydraulic pump motor and bleed accumulator pressure to 0 bar (verify dual pressure gauges).
+Step 2: Disassemble the proportional directional control valve manifold and inspect the O-ring and PTFE backup ring.
+Step 3: If scoring or seal extrusion is observed, install replacement kit Material MAT-SP-902 (High-Pressure Hydraulic Proportional Valve Seal).
+Step 4: Flush hydraulic return filter and verify ISO 4406 fluid cleanliness code 17/15/12.
+
+3. RECOMMISSIONING & APPROVAL RULES
+- Perform three dry-stroke pressure hold tests at 220 bar for 60 seconds with zero pressure decay.
+- All emergency SAP PM work orders exceeding $1,000 require Manager or Admin approval prior to execution.
+- Estimated repair duration: 4.0 hours. Estimated cost: $1,450.

@@ -1,0 +1,33 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Environment & Local Databases
+.env
+backend/db.sqlite3
+backend/staticfiles/
+backend/media/
+backend/qdrant_storage/
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Model binaries & large artifacts
+models/*/
+models/**/*.pkl
+models/**/*.joblib
+models/**/*.pt
+models/**/*.onnx
+!models/.gitkeep
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.run/

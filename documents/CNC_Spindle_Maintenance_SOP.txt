@@ -1,0 +1,18 @@
+STANDARD OPERATING PROCEDURE: CNC SPINDLE THERMAL & VIBRATION MAINTENANCE (SOP-PM-101)
+Equipment Scope: EQ-CNC-01 (DMG Mori DMU-85 5-Axis Machining Center, Work Center WC-MACH-01)
+Plant: 1000 (Austin Precision Plant)
+
+1. PURPOSE AND SAFETY LOCKOUT
+This SOP defines the diagnostic and corrective actions when EQ-CNC-01 experiences spindle bearing overheating (temperature exceeding 80 degrees Celsius) or RMS vibration spikes above 5.5 mm/s.
+Before opening the spindle housing, technicians MUST execute Lockout/Tagout (LOTO) on the main 480V isolator and verify zero spindle RPM.
+
+2. DIAGNOSTIC CHECKS
+- Inspect spindle chiller flow rate and verify coolant return temperature is below 24 degrees Celsius.
+- Review RMS vibration spectrum at 12,000 RPM; peaks at inner-race defect frequency indicate ceramic hybrid bearing fatigue.
+- Check recent Maintenance History for coolant fan relay faults or grease starvation.
+
+3. CORRECTIVE ACTION & SPARE PARTS
+If bearing temperature exceeds 82 degrees Celsius accompanied by vibration above 6.0 mm/s:
+- Replace the spindle bearing assembly using Material MAT-SP-901 (Ceramic Hybrid CNC Spindle Bearing Kit).
+- Torque spindle locknut to 140 Nm and perform a 30-minute staged run-in cycle (3,000 -> 6,000 -> 10,000 RPM) while logging bearing temperature.
+- Estimated repair duration: 4.5 hours. Estimated spare part & labor cost: $1,850.

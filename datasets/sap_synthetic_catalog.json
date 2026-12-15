@@ -1,0 +1,176 @@
+{
+  "metadata": {
+    "description": "Synthetic SAP S/4HANA enterprise master catalog for EnterpriseX AI local development.",
+    "is_simulated": true,
+    "plant_code": "1000"
+  },
+  "materials": [
+    {
+      "material_number": "MAT-FG-101",
+      "description": "Precision Gearbox Housing",
+      "material_type": "FERT",
+      "base_unit": "EA",
+      "standard_price": 420.0,
+      "safety_stock": 40,
+      "reorder_point": 80,
+      "initial_stock": 145
+    },
+    {
+      "material_number": "MAT-FG-102",
+      "description": "Stamped Chassis Frame Assembly",
+      "material_type": "FERT",
+      "base_unit": "EA",
+      "standard_price": 310.0,
+      "safety_stock": 60,
+      "reorder_point": 110,
+      "initial_stock": 180
+    },
+    {
+      "material_number": "MAT-RAW-201",
+      "description": "6061-T6 Aerospace Aluminum Billet",
+      "material_type": "RAW",
+      "base_unit": "KG",
+      "standard_price": 14.5,
+      "safety_stock": 500,
+      "reorder_point": 900,
+      "initial_stock": 1250
+    },
+    {
+      "material_number": "MAT-RAW-202",
+      "description": "Cold-Rolled High-Tensile Steel Sheet",
+      "material_type": "RAW",
+      "base_unit": "KG",
+      "standard_price": 6.8,
+      "safety_stock": 800,
+      "reorder_point": 1400,
+      "initial_stock": 950
+    },
+    {
+      "material_number": "MAT-SP-901",
+      "description": "Ceramic Hybrid CNC Spindle Bearing Kit",
+      "material_type": "ERSA",
+      "base_unit": "EA",
+      "standard_price": 1250.0,
+      "safety_stock": 4,
+      "reorder_point": 6,
+      "initial_stock": 2
+    },
+    {
+      "material_number": "MAT-SP-902",
+      "description": "High-Pressure Hydraulic Proportional Valve Seal",
+      "material_type": "ERSA",
+      "base_unit": "EA",
+      "standard_price": 480.0,
+      "safety_stock": 5,
+      "reorder_point": 8,
+      "initial_stock": 4
+    }
+  ],
+  "vendors": [
+    {
+      "vendor_code": "VND-1001",
+      "name": "Apex Precision Bearings Inc.",
+      "category": "Mechanical Spares",
+      "country": "US",
+      "lead_time_days": 5,
+      "on_time_delivery_rate": 96.4,
+      "quality_rating": 4.8
+    },
+    {
+      "vendor_code": "VND-1002",
+      "name": "Midwest Specialty Metals LLC",
+      "category": "Raw Metals",
+      "country": "US",
+      "lead_time_days": 10,
+      "on_time_delivery_rate": 84.2,
+      "quality_rating": 4.3
+    },
+    {
+      "vendor_code": "VND-1003",
+      "name": "HydroFlow Industrial Systems",
+      "category": "Hydraulics",
+      "country": "DE",
+      "lead_time_days": 14,
+      "on_time_delivery_rate": 91.0,
+      "quality_rating": 4.6
+    }
+  ],
+  "equipment": [
+    {
+      "equipment_id": "EQ-CNC-01",
+      "name": "5-Axis CNC Machining Center #1",
+      "equipment_type": "CNC Machining Center",
+      "work_center": "WC-MACH-01",
+      "manufacturer": "DMG Mori",
+      "model_number": "DMU-85",
+      "serial_number": "DMU85-2023-011",
+      "criticality": "HIGH",
+      "status": "DEGRADED",
+      "operating_hours": 11420.5
+    },
+    {
+      "equipment_id": "EQ-PRESS-02",
+      "name": "600T Hydraulic Stamping Press #2",
+      "equipment_type": "Hydraulic Press",
+      "work_center": "WC-PRESS-01",
+      "manufacturer": "Schuler",
+      "model_number": "HP-600T",
+      "serial_number": "SCH600-2021-044",
+      "criticality": "HIGH",
+      "status": "DOWN",
+      "operating_hours": 15890.0
+    },
+    {
+      "equipment_id": "EQ-CONV-03",
+      "name": "Automated Final Assembly Conveyor",
+      "equipment_type": "Assembly Conveyor",
+      "work_center": "WC-ASSY-01",
+      "manufacturer": "Bosch Rexroth",
+      "model_number": "TS2-Plus",
+      "serial_number": "BRTS2-2022-089",
+      "criticality": "MEDIUM",
+      "status": "OPERATIONAL",
+      "operating_hours": 9310.0
+    },
+    {
+      "equipment_id": "EQ-CHILL-04",
+      "name": "Central Coolant Chiller Unit",
+      "equipment_type": "Industrial Chiller",
+      "work_center": "WC-UTIL-01",
+      "manufacturer": "Trane",
+      "model_number": "CGAF-120",
+      "serial_number": "TR120-2022-019",
+      "criticality": "MEDIUM",
+      "status": "OPERATIONAL",
+      "operating_hours": 14200.0
+    },
+    {
+      "equipment_id": "EQ-ROBOT-05",
+      "name": "6-Axis Robotic Welding Cell #5",
+      "equipment_type": "Robotic Welder",
+      "work_center": "WC-WELD-01",
+      "manufacturer": "FANUC",
+      "model_number": "R-2000iC",
+      "serial_number": "FAN2000-2024-003",
+      "criticality": "HIGH",
+      "status": "OPERATIONAL",
+      "operating_hours": 5120.0
+    }
+  ],
+  "customers": [
+    {
+      "customer_code": "CUS-5001",
+      "name": "Horizon Automotive Group",
+      "industry": "Automotive OEM",
+      "country": "US",
+      "credit_limit": 500000
+    },
+    {
+      "customer_code": "CUS-5002",
+      "name": "VoltDrive Mobility Corp",
+      "industry": "EV Drivetrain",
+      "country": "US",
+      "credit_limit": 350000
+    }
+  ]
+}
